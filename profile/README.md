@@ -2,6 +2,10 @@
 
 # Galtzo FLOSS
 
+<!-- kettle-sponsors:shields:start -->
+<a href="#corporate-sponsorship"><img src="https://logos.galtzo.com/assets/images/sponsors/shield/healthsherpa.svg" alt="sponsor: HealthSherpa"></a> <a href="#corporate-sponsorship"><img src="https://logos.galtzo.com/assets/images/sponsors/shield/microsoft.svg" alt="compute: Microsoft"></a>
+<!-- kettle-sponsors:shields:end -->
+
 Galtzo FLOSS is a collection of Ruby libraries maintained by Peter H. Boling,
 with a focus on keeping useful libraries alive, tested, documented, and
 available across modern and legacy Ruby environments.
@@ -18,6 +22,12 @@ support threads. Some larger projects also have their own RubyForum tags.
 
 Support Galtzo FLOSS through [Open Collective][fund],
 [GitHub Sponsors][sponsor], or [Liberapay][liberapay].
+
+### Corporate Sponsorship
+
+<!-- kettle-sponsors:cards:start -->
+<a href="https://healthsherpa.com"><picture><source media="(max-width: 600px)" srcset="https://logos.galtzo.com/assets/images/sponsors/phone/healthsherpa.svg"><img src="https://logos.galtzo.com/assets/images/sponsors/healthsherpa.svg" align="top" alt="Sponsor: HealthSherpa - GitHub Sponsors"></picture></a> <a href="https://opensource.microsoft.com"><picture><source media="(max-width: 600px)" srcset="https://logos.galtzo.com/assets/images/sponsors/phone/microsoft.svg"><img src="https://logos.galtzo.com/assets/images/sponsors/microsoft.svg" align="top" alt="Sponsor: Microsoft - Azure compute resources &amp; Copilot Max"></picture></a>
+<!-- kettle-sponsors:cards:end -->
 
 ## Projects
 
