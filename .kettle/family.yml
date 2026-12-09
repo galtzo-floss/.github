@@ -1,0 +1,73 @@
+family:
+  name: galtzo-floss
+  mode: sibling_repos
+
+template:
+  local_env:
+    STRUCTUREDMERGE_DEV: "{{config_root}}/../structuredmerge/ruby/gems"
+    STRUCTUREDMERGE_CORE_DEV: "{{config_root}}/../structuredmerge/structuredmerge"
+    KETTLE_DEV_DEV: "{{config_root}}/../kettle-dev"
+
+members:
+  discover: false
+  roots:
+    - active_security
+    - activerecord-tablefree
+    - activerecord-transactionable
+    - activesupport-broadcast_logger
+    - activesupport-logger
+    - activesupport-tagged_logging
+    - gem_bench
+    - gitmoji-regex
+    - include_with_respect
+    - library_tree
+    - month-serializer
+    - require_bench
+    - runtime_groups
+    - rspec-stubbed_env
+    - rspec-pending_for
+    - shields-badge
+    - silent_stream
+    - simple_column-scopes
+    - spyke-connection_lambda
+    - stone_checksums
+    - timecop-rspec
+    - turbo_tests2
+    - undrive_google
+    - debug_logging
+    - flag_shih_tzu
+    - sanitize_email
+    - yaml-converter
+    - yard-fence
+    - yard-galtzo
+    - yard-timekeeper
+    - yard-yaml
+  order:
+    mode: dependency
+    hints:
+      - gitmoji-regex
+      - rspec-stubbed_env
+      - rspec-pending_for
+      - stone_checksums
+      - runtime_groups
+      - turbo_tests2
+      - debug_logging
+      - flag_shih_tzu
+      - sanitize_email
+      - yaml-converter
+      - yard-fence
+      - yard-galtzo
+      - yard-timekeeper
+      - yard-yaml
+
+pre_release:
+  image_url_skip_patterns:
+    - https://img.shields.io/*
+
+release:
+  graph_contract: registry_only
+  waves:
+    - [runtime_groups]
+    - [gitmoji-regex, rspec-stubbed_env, rspec-pending_for, stone_checksums, turbo_tests2, debug_logging, flag_shih_tzu, sanitize_email, yaml-converter, yard-fence, yard-galtzo, yard-timekeeper, month-serializer, activesupport-logger, active_security, activerecord-tablefree, activerecord-transactionable, gem_bench, include_with_respect, library_tree, require_bench, shields-badge, silent_stream, simple_column-scopes, spyke-connection_lambda, timecop-rspec, undrive_google]
+    - [yard-yaml, activesupport-broadcast_logger]
+    - [activesupport-tagged_logging]
