@@ -10,7 +10,6 @@ template:
     KETTLE_DEV_DEV: "{{config_root}}/../kettle-dev"
 
 members:
-  discover: false
   roots:
     - active_security
     - activerecord-tablefree
