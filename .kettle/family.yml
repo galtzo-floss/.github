@@ -1,6 +1,7 @@
 family:
   name: galtzo-floss
   mode: sibling_repos
+  local_path_env: GALTZO_FLOSS_DEV
 
 template:
   local_env:
