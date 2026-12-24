@@ -27,6 +27,7 @@ members:
     - rspec-stubbed_env
     - rspec-pending_for
     - shields-badge
+    - shiftable
     - silent_stream
     - simple_column-scopes
     - spyke-connection_lambda
